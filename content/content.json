@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "fullName": "Asime Domitila",
+    "nickname": "Peach",
+    "releaseAt": "2026-12-18T00:00:00+01:00"
+  },
+  "achievements": [
+    {
+      "title": "What is a REST API",
+      "caption": "Her first article on DEV.",
+      "date": "Nov 19",
+      "icon": "📝",
+      "image": "/day-she-published-article.png",
+      "href": "https://dev.to/asime_domitila_480c0bb37d/what-is-a-rest-api-i3k"
+    },
+    {
+      "title": "APIs, Neon, and auth",
+      "caption": "She built the APIs. Neon held the users.",
+      "icon": "✓",
+      "image": "/eng-1.jpeg"
+    },
+    {
+      "title": "Calcplus",
+      "caption": "A C compiler. The lexer catches what does not belong.",
+      "icon": "λ",
+      "image": "/eng-2.jpeg"
+    },
+    {
+      "title": "Diamond C",
+      "caption": "Her first client. A restaurant in Douala, live.",
+      "icon": "✦",
+      "image": "/diamond-c.png",
+      "href": "https://diamond-c.vercel.app/"
+    },
+    {
+      "title": "Maths tutoring",
+      "caption": "The lesson, said another way.",
+      "icon": "÷"
+    }
+  ],
+  "byTheNumbers": [
+    { "label": "article published", "value": 1 },
+    { "label": "C compiler", "value": 1 },
+    { "label": "client project live", "value": 1 }
+  ],
+  "skills": [
+    { "name": "Engineering student", "level": 1 },
+    { "name": "Full stack dev", "level": 1 },
+    { "name": "Perfect friend", "level": 1 },
+    { "name": "Maths tutor", "level": 1 }
+  ],
+  "songs": {
+    "top5": [
+      { "rank": 1, "title": "Pink + White", "artist": "Frank Ocean", "link": "", "art": "" },
+      { "rank": 2, "title": "Best Part", "artist": "Daniel Caesar, H.E.R.", "link": "", "art": "" },
+      { "rank": 3, "title": "Die For You", "artist": "The Weeknd", "link": "", "art": "" },
+      { "rank": 4, "title": "Self Love", "artist": "Metro Boomin, Coi Leray", "link": "https://open.spotify.com/track/0AAMnNeIc6CdnfNU85GwCH", "art": "" },
+      { "rank": 5, "title": "Location", "artist": "Khalid", "link": "", "art": "" }
+    ]
+  },
+  "friendsSay": {
+    "_dummy": true,
+    "summaryLines": [
+      "Everyone who knows her says she makes room for people.",
+      "The group chat gets kinder when she is in it."
+    ],
+    "threeWords": [
+      { "word": "steady", "count": 4 },
+      { "word": "bright", "count": 3 },
+      { "word": "funny", "count": 3 },
+      { "word": "precise", "count": 2 }
+    ],
+    "testimonials": [
+      {
+        "name": "Amara",
+        "relation": "friend",
+        "showName": true,
+        "quote": "She shows up before anyone has to ask."
+      },
+      {
+        "name": "Kwame",
+        "relation": "brother",
+        "showName": true,
+        "quote": "She still saves me a plate, even from another city."
+      },
+      {
+        "name": "Lea",
+        "relation": "classmate",
+        "showName": true,
+        "quote": "She makes a hard problem feel like company."
+      }
+    ]
+  },
+  "quirks": {
+    "_dummy": true,
+    "catchphrase": "aswear",
+    "stressedWhen": "A deadline, then the quiet before the list.",
+    "happyWhen": "When a student finally gets it.",
+    "snackOrder": "Dolait",
+    "obsession2026": "Compilers, Neon, and the next problem set.",
+    "biographyTitle": "The student who teaches",
+    "leaderboard": [
+      { "label": "Kindnesses", "value": "plenty" }
+    ]
+  },
+  "highlights2026": [
+    {
+      "month": "2026-11",
+      "title": "The article",
+      "detail": "What is a REST API, her first piece on DEV.",
+      "from": "her work"
+    },
+    {
+      "month": "2026",
+      "title": "The compiler",
+      "detail": "Calcplus, a C compiler, from the lexer up.",
+      "from": "her work"
+    },
+    {
+      "month": "2026",
+      "title": "Diamond C",
+      "detail": "Her first client. A restaurant in Douala, live.",
+      "from": "her work"
+    }
+  ],
+  "childhood": {
+    "from": "her brother",
+    "story": "She used to line the shoes up by the door, then go find whoever had been left out of the game.",
+    "_dummy": true
+  },
+  "wishes": [
+    {
+      "from": "Chubby",
+      "relation": "friend",
+      "caption": ""
+    }
+  ],
+  "slides": {
+    "introKicker": "Tilia Wrapped 2026",
+    "introSubtitle": "Her Year",
+    "introLines": [
+      "> git log --author=Tilia --since=2026-01-01",
+      "> published, compiled, shipped",
+      "> her year, compiled"
+    ],
+    "compilingLines": [
+      "> Compiling Asime's 2026…",
+      "> ✓ published",
+      "> ✓ compiled",
+      "> ✓ shipped",
+      "> ✓ taught"
+    ],
+    "compilingSuccess": "Asime's 2026 compiled.",
+    "compilingTitle": "Peach",
+    "showsSetup": "How she shows up.",
+    "helloCaption": "of days, she says hello first",
+    "voiceCaption": "voice notes. She'd rather talk than type.",
+    "vocabLabel": "her vocabulary",
+    "friendsSetup": "The people who know her.",
+    "listen": "Listen on Spotify",
+    "screenshot": "screenshot me",
+    "replay": "Replay from the start",
+    "nextHint": "",
+    "noticedTitle": "Things we admire about you",
+    "noticed": [
+      { "from": "Amara", "text": "We notice she starts the hard thing before anyone asks." },
+      { "from": "Kwame", "text": "We still get the plate, even from another city." },
+      { "from": "Lea", "text": "She makes a proof feel like company." },
+      { "from": "Noah", "text": "She remembers the small thing, even when it was said once." },
+      { "from": "Imani", "text": "She stays after the useful part of the lesson is over." }
+    ],
+    "letter": "This year you did the work in public. What is a REST API, your first article on DEV, so someone else could use it. Then the APIs themselves: Neon, auth, and a database that keeps the users. Calcplus, a compiler in C, not a metaphor. Diamond C, your first client, live in Douala.\n\nYou start. You would rather talk it through than leave it half-written. aswear, when you mean it.\n\nYou shipped the hard parts and still taught the next person.\n\nHappy birthday.",
+    "closing": {
+      "greeting": "Happy Birthday",
+      "line": "Here's to 2027",
+      "summaryLine": "Her 2026 in one card"
+    }
+  }
+}

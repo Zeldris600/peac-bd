@@ -1,0 +1,36 @@
+{
+  "name": "wrapped",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/optimize-media.mjs && node scripts/build-manifest.mjs && next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "prebuild": "node scripts/optimize-media.mjs && node scripts/build-manifest.mjs"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@lottiefiles/dotlottie-react": "^0.22.4",
+    "canvas-confetti": "^1.9.4",
+    "gsap": "^3.15.1",
+    "howler": "^2.2.4",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/howler": "^2.2.13",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

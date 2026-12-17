@@ -1,0 +1,270 @@
+{
+  "audio": {
+    "countdown": [
+      {
+        "src": "/audio/countdown/01-self-love.mp3",
+        "title": "self love"
+      }
+    ],
+    "story": [
+      {
+        "src": "/audio/story/01-dandelions.mp3",
+        "title": "dandelions"
+      }
+    ],
+    "songs": {
+      "top": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ours": "/audio/songs/ours.mp3"
+    }
+  },
+  "photos": {
+    "top5": [
+      {
+        "src": "/photos/top5/1.webp",
+        "alt": "1",
+        "kind": "image",
+        "order": 1
+      },
+      {
+        "src": "/photos/top5/2.webp",
+        "alt": "2",
+        "kind": "image",
+        "order": 2
+      },
+      {
+        "src": "/photos/top5/3.webp",
+        "alt": "3",
+        "kind": "image",
+        "order": 3
+      },
+      {
+        "src": "/photos/top5/4.webp",
+        "alt": "4",
+        "kind": "image",
+        "order": 4
+      },
+      {
+        "src": "/photos/top5/5.webp",
+        "alt": "5",
+        "kind": "image",
+        "order": 5
+      }
+    ],
+    "moments": [
+      {
+        "src": "/photos/moments/moments-with-chubby.mp4",
+        "alt": "moments with chubby",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/moments/moments-with-friend.mp4",
+        "alt": "moments with friend",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/moments/moments-with-friends-2.mp4",
+        "alt": "moments with friends 2",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/moments/moments-with-friends-2.webp",
+        "alt": "moments with friends 2",
+        "kind": "image"
+      }
+    ],
+    "chubby": [
+      {
+        "src": "/photos/chubby/1-gold.webp",
+        "alt": "gold",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/chubby/2-studio.webp",
+        "alt": "studio",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/chubby/3-street.webp",
+        "alt": "street",
+        "kind": "image"
+      }
+    ],
+    "hair": [
+      {
+        "src": "/photos/hair/1-hair-like-witch.mp4",
+        "alt": "hair like witch",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/hair/2-hair-like-w-3.mp4",
+        "alt": "hair like w 3",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/hair/3-hair-like-w-2.mp4",
+        "alt": "hair like w 2",
+        "kind": "video"
+      }
+    ],
+    "food": [
+      {
+        "src": "/photos/food/food-1.webp",
+        "alt": "food 1",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/food/food-2.webp",
+        "alt": "food 2",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/food/food-3.webp",
+        "alt": "food 3",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/food/food-4.webp",
+        "alt": "food 4",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/food/food-5.webp",
+        "alt": "food 5",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/food/food-6.webp",
+        "alt": "food 6",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/food/food-8.webp",
+        "alt": "food 8",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/food/food-9.webp",
+        "alt": "food 9",
+        "kind": "image"
+      }
+    ],
+    "her": [
+      {
+        "src": "/photos/her/1.mp4",
+        "alt": "1",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/2.webp",
+        "alt": "2",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/her/3.webp",
+        "alt": "3",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/her/4.mp4",
+        "alt": "4",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/5.mp4",
+        "alt": "5",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/6.mp4",
+        "alt": "6",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/7.mp4",
+        "alt": "7",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/8.webp",
+        "alt": "8",
+        "kind": "image"
+      },
+      {
+        "src": "/photos/her/9.mp4",
+        "alt": "9",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/10.mp4",
+        "alt": "10",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/11.mp4",
+        "alt": "11",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/12.mp4",
+        "alt": "12",
+        "kind": "video"
+      },
+      {
+        "src": "/photos/her/13.webp",
+        "alt": "13",
+        "kind": "image"
+      }
+    ],
+    "fromFriends": [
+      {
+        "src": "/photos/from-friends/demo.webp",
+        "alt": "demo",
+        "kind": "image"
+      }
+    ],
+    "hero": "/photos/cover/hero.webp"
+  },
+  "wishes": [
+    {
+      "nameKey": "chubby",
+      "name": "Chubby",
+      "type": "video",
+      "src": "/video-wishes/from-friends/chubby.mp4"
+    }
+  ],
+  "avatars": [
+    {
+      "nameKey": "amara",
+      "src": "/friends/amara.webp"
+    },
+    {
+      "nameKey": "imani",
+      "src": "/friends/imani.webp"
+    },
+    {
+      "nameKey": "kwame",
+      "src": "/friends/kwame.webp"
+    },
+    {
+      "nameKey": "lea",
+      "src": "/friends/lea.webp"
+    },
+    {
+      "nameKey": "noah",
+      "src": "/friends/noah.webp"
+    },
+    {
+      "nameKey": "sam",
+      "src": "/friends/sam.webp"
+    }
+  ],
+  "video": {
+    "countdown": "/video/countdown/carousel.mp4"
+  }
+}
