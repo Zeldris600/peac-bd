@@ -44,12 +44,12 @@ export function Friends({ active, paused, media }: SlideProps) {
   const line = captionFor(shots[index]?.src ?? "");
 
   return (
-    <div className="slide-body chubby-slide">
-      <div className="chubby-stage">
+    <div className="slide-body leticia-slide">
+      <div className="leticia-stage">
         {shots.map((photo, photoIndex) => {
           const role = place(photoIndex, index, shots.length);
           return (
-            <figure key={photo.src} className={`chubby-print is-her ${role}`}>
+            <figure key={photo.src} className={`leticia-print is-her ${role}`}>
               <HerFrame
                 photo={photo}
                 play={active && !paused && role !== "is-wait"}
@@ -59,7 +59,7 @@ export function Friends({ active, paused, media }: SlideProps) {
           );
         })}
       </div>
-      <div ref={nameRef} className="chubby-copy is-her-copy">
+      <div ref={nameRef} className="leticia-copy is-her-copy">
         <h2>Her looks.</h2>
         {line ? <p>{line}</p> : null}
       </div>
@@ -78,8 +78,8 @@ function HerFrame({ photo, play, eager }: { photo: ManifestImage; play: boolean;
   }, [play, photo.src]);
 
   if (isVideo(photo)) {
-    return <video ref={videoRef} className="chubby-still" src={photo.src} muted loop playsInline />;
+    return <video ref={videoRef} className="leticia-still" src={photo.src} muted loop playsInline />;
   }
 
-  return <Image src={photo.src} alt="" fill sizes="480px" priority={eager} className="chubby-still" />;
+  return <Image src={photo.src} alt="" fill sizes="480px" priority={eager} className="leticia-still" />;
 }

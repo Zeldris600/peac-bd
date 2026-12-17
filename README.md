@@ -39,10 +39,10 @@ The files in `public/` right now are a demo set so the dev story is not empty. R
 | `public/audio/songs/` | `top1`–`top5` clips, paired with `content.json` |
 | `public/photos/top5/` | Full-card photos named `1`–`5`, in that order |
 | `public/photos/moments/` | More full-card photos and short clips after those, filename order, up to 30 |
-| `public/photos/chubby/` | Still photos with Chubby. They get their own card, leaned together, along with any moments file whose name contains `chubby`. |
+| `public/photos/leticia/` | Still photos with Leticia. They get their own card, leaned together, along with any moments file whose name contains `leticia`. |
 | `public/photos/hair/` | The not-a-hair-day clips. They play after a short joke, in filename order. |
 | `public/photos/food/` | The plates. They follow "Madame Chop." in filename order. |
-| `public/photos/her/` | Portraits of her, numbered. They replace the friends card and lean together the way Chubby's do. |
+| `public/photos/her/` | Portraits of her, numbered. They replace the friends card and lean together the way Leticia's do. |
 | `content/captions.json` | Captions keyed by `top5/<file>`, `moments/<file>`, and `from-friends/<file>` |
 | `public/photos/from-friends/` | Photos and short muted clips. A filename starting with a friend's first name sits on their testimonial. The rest rotate in a "from your friends" strip. |
 | `public/photos/cover/hero.jpg` | Optional finale background |

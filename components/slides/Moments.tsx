@@ -12,7 +12,7 @@ function isVideo(photo: ManifestImage) {
 }
 
 export function Moments({ active, paused, media, onAdvance }: SlideProps) {
-  const photos = media.photos.moments.filter((photo) => !/chubby/i.test(photo.src));
+  const photos = media.photos.moments.filter((photo) => !/leticia/i.test(photo.src));
   const [index, setIndex] = useState(0);
   const [settled, setSettled] = useState(false);
   const advanceRef = useRef(onAdvance);

@@ -1907,19 +1907,19 @@ a {
   line-height: 1.3;
 }
 
-.chubby-slide.slide-body {
+.leticia-slide.slide-body {
   padding: 0;
   background:
     radial-gradient(120% 80% at 50% 18%, #5c3d4a 0%, #3b2a33 58%, #2a1d24 100%);
   overflow: hidden;
 }
 
-.chubby-stage {
+.leticia-stage {
   position: absolute;
   inset: 8% 0 30% 0;
 }
 
-.chubby-print {
+.leticia-print {
   position: absolute;
   top: 16%;
   left: 9%;
@@ -1935,32 +1935,32 @@ a {
   transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.7s ease;
 }
 
-.chubby-print.is-front {
+.leticia-print.is-front {
   z-index: 2;
   transform: translate(6%, 18%) rotate(3.5deg);
 }
 
-.chubby-print.is-back {
+.leticia-print.is-back {
   z-index: 1;
   transform: translate(-2%, -8%) rotate(-6deg);
 }
 
-.chubby-print.is-wait {
+.leticia-print.is-wait {
   z-index: 0;
   opacity: 0;
   transform: translate(16%, 12%) rotate(10deg);
 }
 
-.chubby-still {
+.leticia-still {
   object-fit: cover;
   object-position: center 32%;
 }
 
-.chubby-stage:has(.is-her) {
+.leticia-stage:has(.is-her) {
   inset: 2.5% 0 14% 0;
 }
 
-.chubby-print.is-her {
+.leticia-print.is-her {
   top: 0;
   left: 50%;
   width: auto;
@@ -1968,25 +1968,25 @@ a {
   aspect-ratio: 9 / 16;
 }
 
-.chubby-print.is-her.is-front {
+.leticia-print.is-her.is-front {
   transform: translate(-46%, 1%) rotate(2.4deg);
 }
 
-.chubby-print.is-her.is-back {
+.leticia-print.is-her.is-back {
   transform: translate(-64%, -2%) rotate(-6deg);
 }
 
-.chubby-print.is-her.is-wait {
+.leticia-print.is-her.is-wait {
   transform: translate(-40%, 6%) rotate(8deg);
 }
 
-.chubby-print.is-her .chubby-still,
-.chubby-print.is-her video.chubby-still {
+.leticia-print.is-her .leticia-still,
+.leticia-print.is-her video.leticia-still {
   object-fit: cover;
   object-position: center center;
 }
 
-video.chubby-still {
+video.leticia-still {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -1994,11 +1994,11 @@ video.chubby-still {
   object-fit: cover;
 }
 
-.chubby-print.is-front .chubby-still {
-  animation: chubby-drift 7s ease-in-out alternate infinite;
+.leticia-print.is-front .leticia-still {
+  animation: leticia-drift 7s ease-in-out alternate infinite;
 }
 
-.chubby-copy {
+.leticia-copy {
   position: absolute;
   z-index: 3;
   left: 1.35rem;
@@ -2007,7 +2007,7 @@ video.chubby-still {
   color: #fff6ec;
 }
 
-.chubby-copy h2 {
+.leticia-copy h2 {
   margin: 0;
   font-family: var(--font-script), "Segoe Script", cursive;
   font-size: clamp(3.4rem, 16cqi, 4.6rem);
@@ -2015,23 +2015,23 @@ video.chubby-still {
   line-height: 1.15;
 }
 
-.chubby-copy p {
+.leticia-copy p {
   margin: 0.1rem 0 0;
   font-family: var(--font-serif);
   font-size: 1.05rem;
 }
 
-.chubby-copy.is-her-copy h2 {
+.leticia-copy.is-her-copy h2 {
   font-size: clamp(2.6rem, 12cqi, 3.4rem);
 }
 
-.chubby-copy.is-her-copy p {
+.leticia-copy.is-her-copy p {
   max-width: 16em;
   font-size: 1.15rem;
   line-height: 1.35;
 }
 
-@keyframes chubby-drift {
+@keyframes leticia-drift {
   from { transform: scale(1); }
   to { transform: scale(1.07); }
 }
@@ -3057,8 +3057,8 @@ video.moment-photo,
   .cursor,
   .wish-wave span,
   .moment-photo,
-  .chubby-print,
-  .chubby-print.is-front .chubby-still,
+  .leticia-print,
+  .leticia-print.is-front .leticia-still,
   .outside,
   .bit,
   .sun-bit i,
@@ -3079,20 +3079,20 @@ video.moment-photo,
     animation: none;
   }
 
-  .chubby-print {
+  .leticia-print {
     transition: none;
   }
 
-  .chubby-print.is-front {
+  .leticia-print.is-front {
     transform: none;
   }
 
-  .chubby-print.is-her.is-front {
+  .leticia-print.is-her.is-front {
     transform: translate(-50%, 0);
   }
 
-  .chubby-print.is-back,
-  .chubby-print.is-wait {
+  .leticia-print.is-back,
+  .leticia-print.is-wait {
     display: none;
   }
 }

@@ -2,7 +2,7 @@ import type { ComponentType } from "react";
 import { mergeWishes } from "@/content/load";
 import type { Content, MediaManifest, SlideProps, Stats } from "@/content/types";
 import { Achievements } from "@/components/slides/Achievements";
-import { Chubby } from "@/components/slides/Chubby";
+import { Leticia } from "@/components/slides/Leticia";
 import { Compiling } from "@/components/slides/Compiling";
 import { Finale } from "@/components/slides/Finale";
 import { Food } from "@/components/slides/Food";
@@ -58,17 +58,17 @@ export function buildDeck(content: Content, _stats: Stats, media: MediaManifest)
     slides.push({ id: "skills", manual: false, durationMs: CARD_MS, preload: [], Component: Skills });
   }
 
-  const chubby = [
-    ...(media.photos.chubby ?? []),
-    ...media.photos.moments.filter((photo) => /chubby/i.test(photo.src)),
+  const leticia = [
+    ...(media.photos.leticia ?? []),
+    ...media.photos.moments.filter((photo) => /leticia/i.test(photo.src)),
   ];
-  if (chubby.length) {
+  if (leticia.length) {
     slides.push({
-      id: "chubby",
+      id: "leticia",
       manual: false,
       durationMs: CARD_MS,
-      preload: chubby.map((photo) => photo.src),
-      Component: Chubby,
+      preload: leticia.map((photo) => photo.src),
+      Component: Leticia,
     });
   }
 
@@ -77,7 +77,7 @@ export function buildDeck(content: Content, _stats: Stats, media: MediaManifest)
       id: "moments",
       manual: true,
       durationMs: 0,
-      preload: media.photos.moments.filter((photo) => !/chubby/i.test(photo.src)).slice(0, 3).map((photo) => photo.src),
+      preload: media.photos.moments.filter((photo) => !/leticia/i.test(photo.src)).slice(0, 3).map((photo) => photo.src),
       Component: Moments,
     });
   }

@@ -185,7 +185,7 @@ const manifest = {
   photos: {
     top5: topPhotos(await images("photos/top5")),
     moments: (await mediaItems("photos/moments")).slice(0, 30),
-    chubby: await mediaItems("photos/chubby"),
+    leticia: await mediaItems("photos/leticia"),
     hair: await mediaItems("photos/hair"),
     food: await mediaItems("photos/food"),
     her: await mediaItems("photos/her"),
@@ -208,7 +208,7 @@ const folders = [
   "audio/songs",
   "photos/top5",
   "photos/moments",
-  "photos/chubby",
+  "photos/leticia",
   "photos/hair",
   "photos/food",
   "photos/her",

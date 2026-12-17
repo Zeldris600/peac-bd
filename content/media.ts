@@ -21,7 +21,7 @@ export function getMedia(): MediaManifest {
     photos: {
       top5: data.photos?.top5 ?? [],
       moments: data.photos?.moments ?? [],
-      chubby: data.photos?.chubby ?? [],
+      leticia: data.photos?.leticia ?? [],
       hair: data.photos?.hair ?? [],
       food: data.photos?.food ?? [],
       her: data.photos?.her ?? [],

@@ -22,7 +22,7 @@ export type MediaManifest = {
   photos: {
     top5: ManifestImage[];
     moments: ManifestImage[];
-    chubby: ManifestImage[];
+    leticia: ManifestImage[];
     hair: ManifestImage[];
     food: ManifestImage[];
     her: ManifestImage[];

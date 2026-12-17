@@ -19,12 +19,12 @@ function place(index: number, current: number, count: number) {
   return "is-wait";
 }
 
-export function Chubby({ active, paused, media }: SlideProps) {
+export function Leticia({ active, paused, media }: SlideProps) {
   const reduced = useReducedMotion();
   const nameRef = useRef<HTMLDivElement>(null);
   const shots = [
-    ...media.photos.chubby,
-    ...media.photos.moments.filter((photo) => /chubby/i.test(photo.src)),
+    ...media.photos.leticia,
+    ...media.photos.moments.filter((photo) => /leticia/i.test(photo.src)),
   ];
   const [index, setIndex] = useState(0);
 
@@ -45,23 +45,23 @@ export function Chubby({ active, paused, media }: SlideProps) {
   if (!shots.length) return null;
 
   return (
-    <div className="slide-body chubby-slide">
-      <div className="chubby-stage">
+    <div className="slide-body leticia-slide">
+      <div className="leticia-stage">
         {shots.map((photo, photoIndex) => (
-          <figure key={photo.src} className={`chubby-print ${place(photoIndex, index, shots.length)}`}>
-            <ChubbyFrame photo={photo} active={active} paused={paused} eager={photoIndex === index || photoIndex === (index + 1) % shots.length} />
+          <figure key={photo.src} className={`leticia-print ${place(photoIndex, index, shots.length)}`}>
+            <LeticiaFrame photo={photo} active={active} paused={paused} eager={photoIndex === index || photoIndex === (index + 1) % shots.length} />
           </figure>
         ))}
       </div>
-      <div ref={nameRef} className="chubby-copy">
-        <h2>Chubby</h2>
+      <div ref={nameRef} className="leticia-copy">
+        <h2>Leticia</h2>
         <p>Her best friend.</p>
       </div>
     </div>
   );
 }
 
-function ChubbyFrame({ photo, active, paused, eager }: { photo: ManifestImage; active: boolean; paused: boolean; eager: boolean }) {
+function LeticiaFrame({ photo, active, paused, eager }: { photo: ManifestImage; active: boolean; paused: boolean; eager: boolean }) {
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -72,8 +72,8 @@ function ChubbyFrame({ photo, active, paused, eager }: { photo: ManifestImage; a
   }, [active, paused]);
 
   if (isVideo(photo)) {
-    return <video ref={videoRef} className="chubby-still" src={photo.src} muted loop playsInline />;
+    return <video ref={videoRef} className="leticia-still" src={photo.src} muted loop playsInline />;
   }
 
-  return <Image src={photo.src} alt="" fill sizes="480px" priority={eager} className="chubby-still" />;
+  return <Image src={photo.src} alt="" fill sizes="480px" priority={eager} className="leticia-still" />;
 }

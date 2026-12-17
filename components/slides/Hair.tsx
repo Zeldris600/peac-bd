@@ -25,12 +25,12 @@ export function Hair({ active, paused, media }: SlideProps) {
   if (!clips.length) return null;
 
   return (
-    <div className="slide-body chubby-slide">
-      <div className="chubby-stage">
+    <div className="slide-body leticia-slide">
+      <div className="leticia-stage">
         {clips.map((clip, clipIndex) => {
           const role = place(clipIndex, index, clips.length);
           return (
-            <figure key={clip.src} className={`chubby-print is-her ${role}`}>
+            <figure key={clip.src} className={`leticia-print is-her ${role}`}>
               <HairFrame
                 clip={clip}
                 play={active && !paused && role === "is-front"}
@@ -40,7 +40,7 @@ export function Hair({ active, paused, media }: SlideProps) {
           );
         })}
       </div>
-      <div ref={nameRef} className="chubby-copy is-her-copy">
+      <div ref={nameRef} className="leticia-copy is-her-copy">
         <h2>The bonnet won.</h2>
         <p>On the days her hair clocked out first.</p>
       </div>
@@ -65,7 +65,7 @@ function HairFrame({ clip, play, onEnded }: { clip: ManifestImage; play: boolean
   return (
     <video
       ref={videoRef}
-      className="chubby-still"
+      className="leticia-still"
       src={clip.src}
       muted
       playsInline

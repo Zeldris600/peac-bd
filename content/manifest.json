@@ -58,11 +58,6 @@
     ],
     "moments": [
       {
-        "src": "/photos/moments/moments-with-chubby.mp4",
-        "alt": "moments with chubby",
-        "kind": "video"
-      },
-      {
         "src": "/photos/moments/moments-with-friend.mp4",
         "alt": "moments with friend",
         "kind": "video"
@@ -76,21 +71,26 @@
         "src": "/photos/moments/moments-with-friends-2.webp",
         "alt": "moments with friends 2",
         "kind": "image"
+      },
+      {
+        "src": "/photos/moments/moments-with-leticia.mp4",
+        "alt": "moments with leticia",
+        "kind": "video"
       }
     ],
-    "chubby": [
+    "leticia": [
       {
-        "src": "/photos/chubby/1-gold.webp",
+        "src": "/photos/leticia/1-gold.webp",
         "alt": "gold",
         "kind": "image"
       },
       {
-        "src": "/photos/chubby/2-studio.webp",
+        "src": "/photos/leticia/2-studio.webp",
         "alt": "studio",
         "kind": "image"
       },
       {
-        "src": "/photos/chubby/3-street.webp",
+        "src": "/photos/leticia/3-street.webp",
         "alt": "street",
         "kind": "image"
       }
@@ -232,10 +232,10 @@
   },
   "wishes": [
     {
-      "nameKey": "chubby",
-      "name": "Chubby",
+      "nameKey": "leticia",
+      "name": "Leticia",
       "type": "video",
-      "src": "/video-wishes/from-friends/chubby.mp4"
+      "src": "/video-wishes/from-friends/leticia.mp4"
     }
   ],
   "avatars": [
