@@ -16,7 +16,7 @@ pnpm build
 
 All copy, the dummy questionnaire, and song titles live in `content/content.json`. Chat numbers live in `content/stats.json`. Blocks marked `"_dummy": true` are stand-ins. Replace them when the real answers arrive, and leave the slide components alone.
 
-`?preview=1` opens the story before release. To remove that bypass, set `PREVIEW_QUERY_ENABLED` to `false` in `lib/config.ts`.
+`PREVIEW_QUERY_ENABLED` in `lib/config.ts` is `false`, so `?preview=1` stays on the countdown and there is no Preview button.
 
 To rehearse the countdown, set `NEXT_PUBLIC_RELEASE_AT` to a time a few minutes ahead, in `.env.local`:
 
