@@ -658,10 +658,46 @@ a {
   z-index: 4;
 }
 
-.begin-slide {
-  position: relative;
-  align-items: flex-start;
+.begin-slide.slide-body {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
   overflow: hidden;
+  gap: 1.2rem;
+  padding: 0 1.35rem;
+}
+
+.begin-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.begin-slide .begin-name {
+  margin: 0;
+  font-size: clamp(5.2rem, 26cqi, 7rem);
+  -webkit-text-stroke: 1.2px currentColor;
+  paint-order: stroke fill;
+}
+
+.begin-slide .kicker {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.begin-sound {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ink);
 }
 
 .begin-petals {
@@ -695,7 +731,24 @@ a {
 }
 
 .begin-slide.is-live .begin {
-  animation: begin-glow 2.1s ease-in-out infinite;
+  animation: begin-nudge 1.6s ease-in-out infinite;
+}
+
+.begin-ring {
+  position: absolute;
+  inset: -8px;
+  border: 2px solid var(--rose);
+  border-radius: 999px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.begin-slide.is-live .begin-ring {
+  animation: begin-ripple 1.8s ease-out infinite;
+}
+
+.begin-slide.is-live .begin-ring.is-late {
+  animation-delay: 0.9s;
 }
 
 @keyframes begin-rise {
@@ -709,30 +762,75 @@ a {
   50% { transform: translateY(-7px) scale(1.045); }
 }
 
-@keyframes begin-glow {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(217, 142, 155, 0); }
-  50% { box-shadow: 0 0 0 12px rgba(217, 142, 155, 0.2); }
+@keyframes begin-nudge {
+  0%, 100% { transform: translateY(0) scale(1); }
+  45% { transform: translateY(-6px) scale(1.06); }
+}
+
+@keyframes begin-ripple {
+  0% { transform: scale(0.92); opacity: 0.7; }
+  100% { transform: scale(1.65); opacity: 0; }
 }
 
 .begin {
   position: relative;
   z-index: 1;
-  min-height: 44px;
+  min-height: 52px;
   min-width: 44px;
   border: 0;
   border-radius: 999px;
-  padding: 0.45rem 1.45rem 0.7rem;
+  padding: 0.85rem 1.55rem;
   background: var(--ink);
   color: var(--cream);
-  font-family: var(--font-script), "Segoe Script", cursive;
-  font-size: 1.85rem;
-  font-weight: 400;
-  letter-spacing: 0;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   line-height: 1;
+  box-shadow: 0 12px 28px rgba(59, 42, 51, 0.18);
 }
 
 .hint {
   font-size: 0.95rem;
+}
+
+.play-cta {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  min-height: 48px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.7rem 1.25rem;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  box-shadow: 0 12px 28px rgba(59, 42, 51, 0.18);
+}
+
+.play-cta.is-live {
+  animation: begin-nudge 1.6s ease-in-out infinite;
+}
+
+.play-ring {
+  position: absolute;
+  inset: -8px;
+  border: 2px solid var(--rose);
+  border-radius: 999px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.play-cta.is-live .play-ring {
+  animation: begin-ripple 1.8s ease-out infinite;
+}
+
+.play-cta.is-live .play-ring.is-late {
+  animation-delay: 0.9s;
 }
 
 .now-playing {
@@ -2949,6 +3047,9 @@ video.moment-photo,
   .begin-petal,
   .begin-name,
   .begin,
+  .begin-ring,
+  .play-cta,
+  .play-ring,
   .particle,
   .vinyl.is-on,
   .word,

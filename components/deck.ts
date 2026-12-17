@@ -75,8 +75,8 @@ export function buildDeck(content: Content, _stats: Stats, media: MediaManifest)
   if (media.photos.top5.length || media.photos.moments.length) {
     slides.push({
       id: "moments",
-      manual: false,
-      durationMs: CARD_MS,
+      manual: true,
+      durationMs: 0,
       preload: media.photos.moments.filter((photo) => !/chubby/i.test(photo.src)).slice(0, 3).map((photo) => photo.src),
       Component: Moments,
     });

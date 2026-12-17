@@ -5,6 +5,7 @@ import { getMedia } from "@/content/media";
 import { useAudio } from "@/hooks/useAudio";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { PREVIEW_QUERY_ENABLED, releaseTime } from "@/lib/config";
+import { PlayCue } from "@/components/ui/PlayCue";
 import { gsap } from "@/lib/gsap";
 
 function Digit({ value, reduced }: { value: string; reduced: boolean }) {
@@ -128,7 +129,16 @@ export function Countdown({ onDone }: { onDone: () => void }) {
             <Unit label="minutes" text={clock(minutes)} reduced={reduced} />
             <Unit label="seconds" text={clock(seconds)} reduced={reduced} live />
           </div>
-          <p className="now-playing">{armed ? audio.nowPlaying : "Tap for sound"}</p>
+          {armed ? (
+            <p className="now-playing">{audio.nowPlaying}</p>
+          ) : (
+            <PlayCue
+              onPlay={() => {
+                setArmed(true);
+                audio.startCountdown(tracks);
+              }}
+            />
+          )}
           {PREVIEW_QUERY_ENABLED ? (
             <button
               type="button"

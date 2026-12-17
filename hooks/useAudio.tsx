@@ -141,9 +141,15 @@ export function AudioProvider({ children }: { children: React.ReactNode }) {
         countdown.current.play(tracks, COUNTDOWN_VOLUME);
       },
       crossfadeToStory: (tracks) => {
+        const deck = story.current;
         if (tracks.length) {
-          story.current.play(tracks, 0);
-          story.current.fadeTo(bedVolume.current, CROSSFADE_MS);
+          if (deck.stopped || !deck.howl) {
+            deck.play(tracks, 0);
+            deck.fadeTo(bedVolume.current, CROSSFADE_MS);
+          } else if (!held.current && !deck.howl.playing()) {
+            deck.resume();
+            deck.fadeTo(bedVolume.current, CROSSFADE_MS);
+          }
         }
         if (countdown.current.howl) {
           countdown.current.fadeTo(0, CROSSFADE_MS);
