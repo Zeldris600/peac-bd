@@ -1,30 +1,10 @@
 import { expect, test } from "@playwright/test";
 
-test("preview story stays on the phone", async ({ page }) => {
-  const errors: string[] = [];
-  page.on("pageerror", (error) => errors.push(error.message));
+test("preview cannot skip the countdown", async ({ page }) => {
   await page.goto("/?preview=1");
-  await page.waitForFunction(() => document.documentElement.dataset.ready === "1");
-  await page.getByRole("button", { name: /tap to begin/i }).click();
-  await expect(page.locator("[data-slide]")).toHaveAttribute("data-slide", "intro");
-
-  const seen = ["intro"];
-  for (let step = 0; step < 40; step += 1) {
-    await page.keyboard.press("ArrowRight");
-    const id = await page.locator("[data-slide]").getAttribute("data-slide");
-    if (id && seen.at(-1) !== id) seen.push(id);
-  }
-
-  const overflow = await page.evaluate(
-    () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
-  );
-  expect(overflow).toBe(false);
-  expect(seen).toContain("intro");
-  expect(seen).toContain("achievements");
-  expect(seen).not.toContain("numbers");
-  expect(seen).not.toContain("days");
-  expect(seen.at(-1)).toBe("finale");
-  expect(errors).toEqual([]);
+  await expect(page.getByText("Something for you, Tilia")).toBeVisible();
+  await expect(page.getByRole("button", { name: /^preview$/i })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /tap to begin/i })).toHaveCount(0);
 });
 
 test("countdown flips without loading the story early", async ({ page }, info) => {
